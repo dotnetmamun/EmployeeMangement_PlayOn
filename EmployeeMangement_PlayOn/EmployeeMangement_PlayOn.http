@@ -1,0 +1,6 @@
+@EmployeeMangement_PlayOn_HostAddress = http://localhost:5204
+
+GET {{EmployeeMangement_PlayOn_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
